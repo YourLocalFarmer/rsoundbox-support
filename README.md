@@ -1,8 +1,9 @@
 # RSoundBox
 The meaning of the "R" could be up to your imagination.
+
 A Garry's Mod Addon that overexaggerates gameplay like in a Garry's Mod Machinima.
 
-[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3866274833)
+[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3866274833) | [Example Module-Pack](rsb-guide.lua)
 
 ## What it does
 
@@ -18,7 +19,7 @@ It works on the server. Players need the addon's sounds downloaded, so servers s
 
 ## Install
 
-Subscribe on the [Workshop page](WORKSHOP_LINK), or for a local copy put the addon folder in `garrysmod/addons`.
+Subscribe on the [Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3866274833), or for a local copy put the addon folder in `garrysmod/addons`.
 
 ## Settings
 
@@ -35,7 +36,7 @@ Subscribe on the [Workshop page](WORKSHOP_LINK), or for a local copy put the add
 
 A module is one Lua file in `lua/rsoundbox/modules/` inside any addon. RSoundBox finds it when the server starts, and nothing in RSoundBox itself needs editing. A module that errors is skipped and reported in the console, and the others still load.
 
-See the [example module pack](EXAMPLE_PACK_LINK) for a working addon you can copy.
+See the [example module pack](rsb-guide.lua) for a working addon you can copy.
 
 ### Addon layout
 
