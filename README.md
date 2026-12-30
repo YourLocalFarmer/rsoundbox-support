@@ -3,7 +3,7 @@ The meaning of the "R" could be up to your imagination.
 
 A Garry's Mod Addon that overexaggerates gameplay like in a Garry's Mod Machinima.
 
-[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3866274833) | [Example Module-Pack](rsb-guide.lua)
+[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3866274833) | [Example Module-Pack](rsb-guide.lua) | [TroubleShooting](https://github.com/YourLocalFarmer/rsoundbox-support/issues)
 
 ## What it does
 
