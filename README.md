@@ -53,7 +53,18 @@ Name the module file after your pack. Two files with the same name in different 
 Add this to the download file so players receive your sounds, with your own Workshop ID:
 
 ```lua
-resource.AddWorkshop("0000000000")
+local addonName = "Workshop Addon Name"
+resource.AddWorkshop(0000000000)
+hook.Add("Initialize", "rsbCheckBase", function()
+    if RSoundBox then return end
+    for _, addon in ipairs(engine.GetAddons()) do
+        if addon.wsid == workshopId then
+            addonName = addon.title
+            break
+        end
+    end
+    ErrorNoHalt(addonName .. " needs RSoundBox mounted\n")
+end)
 ```
 
 Sounds must be `.wav` files. Folders are written relative to `sound/`. Also list RSoundBox as a required item on your Workshop page.
