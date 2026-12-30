@@ -1,2 +1,4 @@
-# rsoundbox-support
-Proper documentation of how to add custom content to RSoundbox.
+# RSoundBox Module API
+
+RSoundBox loads extra Lua files from `lua/rsoundbox/modules/` in any mounted addon.
+API version: **1**
