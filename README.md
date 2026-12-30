@@ -84,12 +84,12 @@ RSoundBox.addVoiceGroup("myVoice", "voices/npcs/myVoice", false)
 
 ### Voice groups
 
-Each folder inside a voice group is an event. `firing` plays when an armed NPC spots an enemy, `kill` after it kills something and `lowHealth` when it is badly hurt. Any other folder name is yours to play with `RSoundBox.playVoiceEvent`.
+Each folder inside a voice group is an event. `firing` plays when an armed NPC spots an enemy, `kill` after it kills something and `lowhealth` when it is badly hurt. Any other folder name is yours to play with `RSoundBox.playVoiceEvent`.
 
 ```
 sound/voices/npcs/yourVoice/firing/
 sound/voices/npcs/yourVoice/kill/
-sound/voices/npcs/yourVoice/lowHealth/
+sound/voices/npcs/yourVoice/lowhealth/
 sound/voices/npcs/yourVoice/taunt/
 ```
 
