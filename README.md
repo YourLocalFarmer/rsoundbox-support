@@ -36,7 +36,7 @@ Subscribe on the [Workshop page](https://steamcommunity.com/sharedfiles/filedeta
 
 A module is one Lua file in `lua/rsoundbox/modules/` inside any addon. RSoundBox finds it when the server starts, and nothing in RSoundBox itself needs editing. A module that errors is skipped and reported in the console, and the others still load.
 
-See the [example module pack](rsb-guide.lua) for a working addon you can copy.
+See the [example module pack](rsndexmple) for a working addon you can copy.
 
 ### Addon layout
 
