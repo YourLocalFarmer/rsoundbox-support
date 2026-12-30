@@ -7,7 +7,7 @@ A Garry's Mod Addon that overexaggerates gameplay like in a Garry's Mod Machinim
 
 ## What it does
 
-- Death sounds that depend on the damage type: bullet, blast, vehicle, crush, fall, generic and melee
+- Death sounds that depend on damage scaling; the higher the damage, the longer a entity will scream.
 - Pain sounds that change with how hard you were hit
 - Headshot sounds
 - Fall screams that start by speed, with a shorter scream when the landing would kill, and wind that builds near the ground
