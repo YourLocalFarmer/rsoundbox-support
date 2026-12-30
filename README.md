@@ -69,7 +69,7 @@ RSoundBox.addVoiceGroup("myVoice", "voices/npcs/myVoice", false)
 
 ### Versions
 
-`RSoundBox.apiVersion` is currently **1**. It only goes up for breaking changes, such as a renamed function or changed arguments. New functions and hooks don't change it, so check for those directly, for example `if RSoundBox.addDamageType then`.
+`RSoundBox.apiVersion` is currently **1.0**. It only goes up for breaking changes, such as a renamed function or changed arguments. New functions and hooks don't change it, so check for those directly, for example `if RSoundBox.addDamageType then`.
 
 ### Voice groups
 
@@ -119,6 +119,3 @@ sound/voices/npcs/yourVoice/taunt/
 | `rSoundBoxSpotVoice` | `npc` | Return `false` to stay silent, or a set to play instead of the group's `firing` lines |
 | `rSoundBoxFallScream` | `ent, isShort` | Return `false` to cancel the scream, or a set to play instead |
 
-## Credits and license
-
-Made by YOUR_NAME. LICENSE_TEXT_OR_LINK
