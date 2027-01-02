@@ -27,9 +27,9 @@ Subscribe on the [Workshop page](https://steamcommunity.com/sharedfiles/filedeta
 
 | Console variable | Default | What it does |
 |---|---|---|
-| `rsoundbox_sounds_enabled` | 1 | Damage type, headshot and fall sounds |
-| `rsoundbox_voices_enabled` | 1 | Pain, death and fall scream voices |
-| `rsoundbox_npc_interactions` | 1 | NPC voice lines |
+| `rsoundbox_sounds_enabled` | 1 | Obnoxious Damage Sounds, Fall wind when airborne, Headshot Sounds  |
+| `rsoundbox_voices_enabled` | 1 | NPC Voices, Pain/Death Noises and Falling Screams |
+| `rsoundbox_npc_interactions` | 1 | NPC Voices |
 | `rsoundbox_override_vanilla` | 1 | Replaces vanilla sounds with RSoundBox ones |
 
 `rsoundbox_modules` lists the loaded modules in the server console.
@@ -40,7 +40,65 @@ A module is one Lua file in `lua/rsoundbox/modules/` inside any addon. RSoundBox
 
 See the [example module pack](rsndexmple) for a working addon you can copy.
 
-### Addon layout
+### RSoundBox Base: Insides
+
+# Resolved Damage Strings (For creating new damage sounds or On-Death sounds):
+These are the only supported damage types added.
+
+```
+    DMG_BULLET = "bullet"
+    DMG_GENERIC = "generic"
+    DMG_FALL = "fall"
+    MELEE = "melee"
+    DMG_VEHICLE = "vehicle"
+    DMG_CRUSH = "crush"
+    DMG_BLAST = "blast"
+    DMG_BULLET = "bullet"
+```
+`DMG_CLUB` and `DMG_SLASH` are both resolved as "melee" only.
+
+# Current layout of where to start;
+Will possibly change in further updates on RSoundBox.
+
+```
+rsoundbox/
+    addon.json
+    lua/autorun/handler.lua
+    lua/rsoundbox/modules/*.lua
+    sound/fleshbreak.wav
+    sound/death/male/critical/*.wav
+    sound/death/male/minimal/*.wav
+    sound/death/male/suicide/*.wav
+    sound/death/female/critical/*.wav
+    sound/death/female/minimal/*.wav
+    sound/death/female/suicide/*.wav
+    sound/raredeath/male/*.wav
+    sound/raredeath/female/*.wav
+    sound/falling/fallnear.wav
+    sound/falling/screams/male/*.wav
+    sound/falling/screams/female/*.wav
+    sound/falling/screams_short/male/*.wav
+    sound/falling/screams_short/female/*.wav
+    sound/pain/male/minor/*.wav
+    sound/pain/male/major/*.wav
+    sound/pain/female/minor/*.wav
+    sound/pain/female/major/*.wav
+    sound/player/headshot/*.wav
+    sound/player/death/DMG_TYPE/*.wav
+    sound/player/pain/DMG_TYPE/*.wav
+    sound/replace/body/*.wav
+    sound/replace/fall/*.wav
+    sound/replace/flesh/*.wav
+    sound/replace/footsteps/*.wav
+    sound/voices/caughtfire.wav
+    sound/voices/npcs/male/*voicegroup_folder
+    sound/voices/npcs/female/*voicegroup_folder
+```
+
+
+
+
+### Custom-Addon: Layout
 
 ```
 yourPack/
@@ -49,6 +107,8 @@ yourPack/
     lua/autorun/server/yourPackDownload.lua
     sound/voices/npcs/(female/male)/yourVoice/firing/*.wav
 ```
+
+
 
 Name the module file after your pack. Two files with the same name in different addons will clash, and only one will load. The same goes for hook names, so give yours a prefix.
 
