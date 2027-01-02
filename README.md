@@ -40,9 +40,9 @@ A module is one Lua file in `lua/rsoundbox/modules/` inside any addon. RSoundBox
 
 See the [example module pack](rsndexmple) for a working addon you can copy.
 
-### RSoundBox Base: Insides
+# RSoundBox Base: Insides
 
-# Resolved Damage Strings (For creating new damage sounds or On-Death sounds):
+### Resolved Damage Strings (For creating new damage sounds or On-Death sounds):
 These are the only supported damage types added.
 
 ```
@@ -57,7 +57,7 @@ These are the only supported damage types added.
 ```
 `DMG_CLUB` and `DMG_SLASH` are both resolved as "melee" only.
 
-# Current layout of where to start;
+### Current layout of where to start;
 Will possibly change in further updates on RSoundBox.
 
 ```
