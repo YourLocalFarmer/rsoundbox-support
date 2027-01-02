@@ -54,6 +54,7 @@ These are the only supported damage types added.
     DMG_CRUSH = "crush"
     DMG_BLAST = "blast"
     DMG_BULLET = "bullet"
+    DMG_DISSOLVE = "dissolve"
 ```
 `DMG_CLUB` and `DMG_SLASH` are both resolved as "melee" only.
 
