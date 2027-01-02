@@ -47,7 +47,7 @@ yourPack/
     addon.json
     lua/rsoundbox/modules/yourPack.lua
     lua/autorun/server/yourPackDownload.lua
-    sound/voices/npcs/yourVoice/firing/*.wav
+    sound/voices/npcs/(female/male)/yourVoice/firing/*.wav
 ```
 
 Name the module file after your pack. Two files with the same name in different addons will clash, and only one will load. The same goes for hook names, so give yours a prefix.
@@ -113,16 +113,16 @@ Each folder inside a voice group is an event. If a group has no folder for an ev
 Any other folder name is yours to play with `RSoundBox.playVoiceEvent`.
 
 ```
-sound/voices/npcs/yourVoice/firing/
-sound/voices/npcs/yourVoice/kill/
-sound/voices/npcs/yourVoice/lowhealth/
-sound/voices/npcs/yourVoice/onfire/
-sound/voices/npcs/yourVoice/prehelp/
-sound/voices/npcs/yourVoice/panic/
-sound/voices/npcs/yourVoice/help/
-sound/voices/npcs/yourVoice/respond/
-sound/voices/npcs/yourVoice/relief/
-sound/voices/npcs/yourVoice/taunt/
+sound/voices/npcs/(female/male)/yourVoice/firing/
+sound/voices/npcs/(female/male)/yourVoice/kill/
+sound/voices/npcs/(female/male)/yourVoice/lowhealth/
+sound/voices/npcs/(female/male)/yourVoice/onfire/
+sound/voices/npcs/(female/male)/yourVoice/prehelp/
+sound/voices/npcs/(female/male)/yourVoice/panic/
+sound/voices/npcs/(female/male)/yourVoice/help/
+sound/voices/npcs/(female/male)/yourVoice/respond/
+sound/voices/npcs/(female/male)/yourVoice/relief/
+sound/voices/npcs/(female/male)/yourVoice/taunt/
 ```
 
 Female NPCs pick from their own groups. Add one with `RSoundBox.addFemaleVoiceGroup`, and it uses the same folder layout.
