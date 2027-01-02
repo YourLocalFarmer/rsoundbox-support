@@ -1,4 +1,4 @@
-# RSoundBox v1.0
+# RSoundBox v2.0
 The meaning of the "R" could be up to your imagination.
 
 A Garry's Mod Addon that overexaggerates gameplay like in a Garry's Mod Machinima.
